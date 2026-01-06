@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Confirmation Page</title>
+</head>
+<body>
+
+<h2>Confirmation Page</h2>
+
+The Student is confirmed : <span th:text="${student.name}"/>
+
+<br><br>
+RollNumber is confirmed : <span th:text=" ${student.roll_No}"/>
+<br><br>
+Nationality is confirmed : <span th:text="${student.country}" />
+<br><br>
+
+Language is confirmed : <span th:text="${student.language}" />
+<br><br>
+
+OS is confirmed :
+<ul>
+    <li th:each="sys : ${student.System}"
+        th:text="${sys}">
+    </li>
+</ul>
+
+</body>
+</html>
